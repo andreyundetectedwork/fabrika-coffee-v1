@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fabrika coffee</title>
+    <!-- Google Fonts: Unbounded & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Custom Cyberpunk Crosshair Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="#" class="logo">FABRIKA<span>.COFFEE</span></a>
+            
+            <nav class="desktop-nav">
+                <a href="#menu" data-i18n="nav_menu">Meni</a>
+                <a href="#locations" data-i18n="nav_locations">Lokacije</a>
+                <a href="#delivery" data-i18n="nav_delivery">Dostava</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" target="_blank" rel="noopener noreferrer" class="glovo-btn-header" data-i18n="order_glovo">
+                    Naruči Glovo
+                </a>
+                <button class="burger-btn" id="burgerBtn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <div class="mobile-drawer" id="mobileDrawer">
+            <nav class="mobile-nav">
+                <a href="#menu" class="mobile-link" data-i18n="nav_menu">Meni</a>
+                <a href="#locations" class="mobile-link" data-i18n="nav_locations">Lokacije</a>
+                <a href="#delivery" class="mobile-link" data-i18n="nav_delivery">Dostava</a>
+            </nav>
+            <div class="mobile-drawer-footer">
+                <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" target="_blank" rel="noopener noreferrer" class="glovo-btn-mega" data-i18n="order_glovo">Naruči Glovo</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg-noise"></div>
+        <div class="hero-content">
+            <div class="hero-subtitle-tag" data-i18n="hero_tag">INDUSTRIAL COFFEE LAB // MONTENEGRO</div>
+            <h1 class="hero-title">FABRIKA<br><span class="outline-text">COFFEE</span></h1>
+            <p class="hero-desc" data-i18n="hero_desc">Specijalitet kafa, monolitni ukusi i beskompromisan cyberpunk vajb u Podgorici i Herceg Novom.</p>
+            <div class="hero-cta-group">
+                <a href="#menu" class="btn-primary" data-i18n="explore_menu">Pregledaj meni</a>
+                <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" target="_blank" rel="noopener noreferrer" class="btn-accent" data-i18n="order_glovo">Naruči putem Glovo</a>
+            </div>
+        </div>
+        <div class="hero-marquee">
+            <div class="marquee-track">
+              <span>PODGORICA</span> // <span>HERCEG NOVI</span> // <span>100% ARABIKA</span> // <span>SPECIALTY COFFEE</span> // <span>PODGORICA</span> // <span>HERCEG NOVI</span> // <span>100% ARABIKA</span> // <span>SPECIALTY COFFEE</span> //
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="section-header">
+            <h2 class="section-title" data-i18n="menu_title">KATALOG / <span class="text-accent">MENI</span></h2>
+            <div class="category-filters" id="categoryFilters">
+                <!-- Dynamically populated or rendered -->
+            </div>
+        </div>
+
+        <div class="menu-container" id="menuContainer">
+            <!-- Items rendered by JS -->
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="locations-section">
+        <div class="section-header">
+            <h2 class="section-title" data-i18n="loc_title">LOKACIJE / <span class="text-pink">MREŽA</span></h2>
+            <p class="section-subtitle" data-i18n="loc_subtitle">Pronađite našu industrijsku stanicu kafe na 5 lokacija</p>
+        </div>
+
+        <div class="locations-grid">
+            <div class="location-card">
+                <div class="loc-index">01</div>
+                <h3 class="loc-city">Podgorica</h3>
+                <p class="loc-address">bb Bracana Bracanovića, Podgorica 81000, Черногория</p>
+            </div>
+            <div class="location-card">
+                <div class="loc-index">02</div>
+                <h3 class="loc-city">Podgorica</h3>
+                <p class="loc-address">27 Moskovska, Podgorica 81000, Черногория</p>
+            </div>
+            <div class="location-card">
+                <div class="loc-index">03</div>
+                <h3 class="loc-city">Podgorica</h3>
+                <p class="loc-address">23 Novaka Miloševa, Podgorica 81000, Черногория</p>
+            </div>
+            <div class="location-card">
+                <div class="loc-index">04</div>
+                <h3 class="loc-city">Podgorica</h3>
+                <p class="loc-address">C7V7+8H9, Bulevar Ivana Crnojevića, Podgorica, Черногория</p>
+            </div>
+            <div class="location-card">
+                <div class="loc-index">05</div>
+                <h3 class="loc-city">Herceg-Novi</h3>
+                <p class="loc-address">13 Njegoševa, Herceg - Novi 85340, Черногория</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery & Contact Section -->
+    <section id="delivery" class="delivery-section">
+        <div class="delivery-card">
+            <div class="delivery-content">
+                <span class="delivery-tag" data-i18n="del_tag">ONLINE NARUČIVANJE</span>
+                <h2 class="delivery-title" data-i18n="del_title">DOSTAVA PREKO GLOVO PLATFORME</h2>
+                <p class="delivery-desc" data-i18n="del_desc">Naručite omiljenu specijalitet kafu, kroasane i zrna direktno na vašu adresu.</p>
+                <div class="delivery-actions">
+                    <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" target="_blank" rel="noopener noreferrer" class="btn-accent btn-large" data-i18n="order_glovo">Naruči odmah na Glovo</a>
+                    <a href="tel:+38269990922" class="phone-link">+382 69 990 922</a>
+                </div>
+            </div>
+            <div class="delivery-socials">
+                <a href="https://www.instagram.com/fabrikacoffeecg?igsh=MWw1bjM3cmU0ZW1ldA==" target="_blank" rel="noopener noreferrer" class="social-badge">
+                    <span>INSTAGRAM</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo">FABRIKA<span>.COFFEE</span></span>
+                <p data-i18n="footer_rights">Sva prava zadržana. Više lokacija u Crnoj Gori.</p>
+            </div>
+            <div class="footer-contact">
+                <a href="tel:+38269990922">+382 69 990 922</a>
+                <span class="info-badge" data-i18n="footer_multiloc">nekoliko точек</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Floating Action Bar -->
+    <div class="mobile-action-bar">
+        <a href="#menu" class="mob-bar-btn" data-i18n="nav_menu">Meni</a>
+        <a href="https://glovoapp.com/sr/me/podgorica/stores/fabrika-coffee-pdg?utm_medium=organic&utm_campaign=google_reserve_place_order_action&utm_source=google" target="_blank" rel="noopener noreferrer" class="mob-bar-btn mob-glovo" data-i18n="order_glovo">Glovo ⚡</a>
+        <a href="#locations" class="mob-bar-btn" data-i18n="nav_locations">Lokacije</a>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
